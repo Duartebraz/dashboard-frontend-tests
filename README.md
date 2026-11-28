@@ -9,8 +9,6 @@ Para rodar a suíte de testes do front-end, execute o seguinte comando:
 
 npm test
 
-Copy
-bash
 Cobertura e Resultados Atuais:
 
 Testes Abrangentes: O dashboard possui uma suíte com testes automatizados cobrindo componentes críticos, todos executados com sucesso, organizados em 5 grandes grupos de validação.
