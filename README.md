@@ -25,6 +25,7 @@ Confiabilidade da Interface: A cobertura inclui testes de renderização, estado
    ```bash
    git clone https://github.com/Duartebraz/testes.git
    cd testes
+   
 2. Instale as dependências:
 
 Bash
